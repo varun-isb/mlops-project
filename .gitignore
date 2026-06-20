@@ -1,0 +1,10 @@
+.venv/                # virtual environment - never commit
+__pycache__/
+*.pyc
+.env                  # secrets - never commit
+data/raw/             # large data -> use DVC instead
+data/processed/
+mlruns/               # MLflow local data
+.ipynb_checkpoints/
+.DS_Store             # macOS metadata
+Thumbs.db             # Windows metadata
